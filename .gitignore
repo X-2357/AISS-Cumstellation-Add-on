@@ -1,0 +1,31 @@
+# Built archives and the body meshes they carry stay out of git. The shells are cut from other authors' bodies (VCO, A-Body, ZBB, Bethesda's own),
+# so they ship as release downloads once permissions are settled, not in the source tree. Everything here is rebuildable with tools/.
+*.ba2
+*.zip
+*.dds
+*.nif
+*.mesh
+/stage*/
+/extract*/
+/work/
+/combos/
+/sides/
+/preview/
+/editions/
+*.log
+__pycache__/
+*.pyc
+
+# Only the source the licence needs is published: README, licence and notice, the script, and the mask tool.
+# Everything below stays on the owner's PC (never delete it) but is not tracked.
+/ADAPT.md
+/CLAUDE.md
+/Source/backup/
+/Source/pending/
+/X2357 Liquid Overlay Fixed (private)/
+/build/
+/release/*
+!/release/LICENSE.txt
+!/release/NOTICE.txt
+/tools/*
+!/tools/make_masks_ocum.py

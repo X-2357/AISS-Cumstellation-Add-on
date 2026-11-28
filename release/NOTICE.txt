@@ -1,0 +1,9 @@
+AISS: Cumstellation Add-on 1.1.0
+An add-on for AISS by X-2357. Adults only (18+). The description is on the mod page.
+
+Licence: this add-on's own files (the script, plugin, build tools and opacity maps) are released under the GNU General Public License v3. The licence text is in LICENSE.txt.
+The body shells are included under their authors' permissions and are not relicensed.
+
+Credit: OCum Ascended by Aietos, GPL-3. The shapes of the marks: this add-on's opacity maps are derived from its overlay textures and changed.
+
+Source (the script and the tool that makes the opacity maps): github.com/X-2357/AISS-Cumstellation-Add-on
