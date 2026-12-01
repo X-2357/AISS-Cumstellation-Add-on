@@ -29,3 +29,4 @@ __pycache__/
 !/release/NOTICE.txt
 /tools/*
 !/tools/make_masks_ocum.py
+/backup/

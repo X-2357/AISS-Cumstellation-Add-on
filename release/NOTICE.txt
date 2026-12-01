@@ -1,4 +1,4 @@
-AISS: Cumstellation Add-on 1.1.0
+AISS: Cumstellation Add-on 1.1.1
 An add-on for AISS by X-2357. Adults only (18+). The description is on the mod page.
 
 Licence: this add-on's own files (the script, plugin, build tools and opacity maps) are released under the GNU General Public License v3. The licence text is in LICENSE.txt.

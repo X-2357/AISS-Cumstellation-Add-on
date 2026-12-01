@@ -25,7 +25,7 @@ material that drew there.}
 ; OWNER   This script owns every overlay item. One ledger row per worn item: actor, item, expiry, scene handle.
 ;         TryEquip puts an item on; its retry CheckWorn repeats that for a row already claimed; both pass the
 ;         adult gate first. Teardown is the only place a row comes off; ClearActor sweeps items with no row.
-;         Assignment only: AddItem + EquipItem on a slot few outfits use (slots 14, 12, 60, 61, 56 and 53), undone by UnequipItem + RemoveItem.
+;         Assignment only: AddItem + EquipItem on a slot few outfits use (slots 50, 25, 48, 16, 53 and 30), undone by UnequipItem + RemoveItem.
 ;         No faction, base record, actor value, outfit or face data is touched.
 ; EXITS   Every exit below reaches Teardown or ClearActor.
 ;         Timer: expiry passes (MaxSeconds after the fire, or EndDelaySeconds after the scene ends).
@@ -73,11 +73,11 @@ material that drew there.}
 ; VARIATION look = placement number 0..10 (face1-5, chest1-3, lower1-3). strength = light/heavy, 22 items.
 ;         CYCLE: ItemUsed is a bag over those 22. A draw takes a random unused item the zone allows, and the zone's
 ;         items come back only once all of them have been used, so every variation shows before any repeats.
-;         STACK: each region has two layers, each its own biped slot: face 60 then 14, chest 61 then 12,
-;         lower 56 then 53. Layer 2 is a second ARMO set (ArmoLayer2) on the same meshes. Slots are the README table.
+;         STACK: each region has two layers, each its own biped slot: face 50 then 25, chest 48 then 16,
+;         lower 53 then 30. Layer 2 is a second ARMO set (ArmoLayer2) on the same meshes. Slots are the README table.
 ;         A shell must share neither the ARMO nor the ARMA slot of a worn garment: the ARMO slot decides which one the engine unequips (the redress put the
 ;         boots on slot 15 back and pushed a face look off), the ARMA slot decides which one is drawn (Amara's jeans draw in 13, so a lower look on 13 made them
-;         vanish while still counted worn). So the shells use the least claimed bits, and the first layer of face and chest (the one seen over clothes) takes the cleanest, 60 and 61: in a group scene Sophia Grace's outfit hid her face mark on 14, which about 215 modded outfit addons draw in.
+;         vanish while still counted worn). So the shells use little claimed bits. 2026-11-30: marks stayed worn but vanished at a redress, so they left 60, 61 and 56 (reported to draw as one slot with 21, 28, 31, 55-58 and 62) and the Modular Outfit System's 14 and 12.
 ;         A finish lands HitsFor hits, PulseSeconds apart: men in the scene, plus 0 or 1, so a gangbang stacks far
 ;         more than a couple. The first hit follows the clip (ZoneForClip); forced for f_breast and f_kneel,
 ;         preferred on PreferPercent of draws otherwise. Later hits go to an empty region, then a second layer,
